@@ -1,0 +1,25 @@
+.env
+.env.*
+!.env.example
+
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Test and tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.uv-cache/
+.uv-tools/
+.uv-python/
+htmlcov/
+.coverage
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
